@@ -16,11 +16,15 @@ Bijkomende overwegingen:
 
 ## Gebruikte stack
 
+### Database
+
 * [Airtable](https://airtable.com/) voor het formulier en opslag van alle data.
   - Reden: ze hebben een royaal gratis plan, en je krijgt een heel toegankelijke REST API erbij. En je kan in het gratis plan integreren met Google om namens een GMail adres een email eruit te sturen.
   - Alternatief: Google Spreadsheet + Google Forms
     - Pros: gratis zonder limiet op aantal records, minder "vervelende" branding
     - Cons: de API is een stuk ingewikkelder. (Niet per se slechter, maar veel meer werk), en voor zover ik weet kan je niet een custom email automatisch wegsturen
+
+### Automatisering
 
 * [Integromat](https://www.integromat.com) voor het autmatiseren van de geocoding en het bevestigen van emailadressen
   - Reden: hebben een prima gratis plan dat voorlopig voldoende aanmeldingen kan afhandelen. En een sexy visuele interface, en een eenvoudig te begrijpen set "functies" waarmee je enorm veel kan, maar die niet ingewikkelder is dan Excel.
@@ -30,5 +34,18 @@ Bijkomende overwegingen:
   - Alternatief: IFTTT
     - Cons: weinig ervaring mee
 
-* [Cloudflare](https://www.cloudflare.com) - op dit moment alleen voor workers. Ik heb daar een worker staan die van Airtable alle records ophaalt, de coördinaten eruit vist, en teruggeeft. Zodoende kan een bezoeker geen privacygevoelige informatie zien, én geen Airtable API key. (Airtable zelf zou dit kunnen doen op een betaald plan)
+* [Nominatim](https://www.nominatim.org) – de live API voor OpenStreetsMap, voor het geocoden van postcodes in Nederland.
+  - Reden: Gratis.
+  - Alternatief: Google Maps API. Kost geld.
+
+### De kaart
+
+* [Cloudflare](https://www.cloudflare.com) - op dit moment alleen voor workers. 
+  - Ik heb daar een worker staan die van Airtable alle records ophaalt, de coördinaten eruit vist, en teruggeeft. Zodoende kan een bezoeker geen privacygevoelige informatie zien, én geen Airtable API key. (Airtable zelf zou dit kunnen doen op een betaald plan)
+
+* [OpenStreetsMap](https://www.openstreetmap.org/) voor het kaartmateriaal
+
+* [leaflet.js](https://leafletjs.com/) - voor het renderen en tekenen op een OpenStreetsMap kaart
+
+## Tools voor contributors
 
