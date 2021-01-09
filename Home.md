@@ -16,6 +16,8 @@ Bijkomende overwegingen:
 
 ## Gebruikte stack
 
+![Stadsjutters](https://user-images.githubusercontent.com/2717093/104096126-ebd55500-529a-11eb-919e-f54391d3e35c.png)
+
 ### Database
 
 * [Airtable](https://airtable.com/) voor het formulier en opslag van alle data.
