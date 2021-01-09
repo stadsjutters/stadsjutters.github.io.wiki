@@ -28,6 +28,10 @@ Bijkomende overwegingen:
 
 ### Automatisering
 
+* [Airtable](https://airtable.com/) gebruikt integratie met GMail om via een Automation een email te versturen na het toevoegen van een record
+
+* [GMail](https://mail.google.com) voor het versturen van de e-mails
+
 * [Integromat](https://www.integromat.com) voor het autmatiseren van de geocoding en het bevestigen van emailadressen
   - Reden: hebben een prima gratis plan dat voorlopig voldoende aanmeldingen kan afhandelen. En een sexy visuele interface, en een eenvoudig te begrijpen set "functies" waarmee je enorm veel kan, maar die niet ingewikkelder is dan Excel.
   - Alternatief: Zapier
