@@ -55,3 +55,4 @@ Bijkomende overwegingen:
 
 ## Tools voor contributors
 
+* [Passbolt](https://passbolt.pelle.codes) - Om de kosten laag te houden, heb ik een self-hosted password manager geïnstalleerd op een van mijn servers, die toestaat alle benodigde login-data op te slaan en te delen met het hele team, zodoende hoeven we niet meerdere gebruikers aan te maken.
